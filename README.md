@@ -254,13 +254,17 @@ Plotly, Streamlit
 ---
 
 
+
 ## 📈 Contribution Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SOFEEN-ZAID&theme=tokyo-night&hide_border=true&area=true"/>
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=SOFEEN-ZAID&bg_color=0d1117&color=00d9ff&line=00d9ff&point=ffffff&area=true&hide_border=true)](https://github.com/SOFEEN-ZAID)
 
 </div>
+
+---
+
 
 ---
 
