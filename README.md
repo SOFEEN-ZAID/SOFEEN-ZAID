@@ -1,239 +1,279 @@
 
+<!-- ================= COSMIC AI HEADER ================= -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E7490,100:00D9FF&height=220&section=header&text=SOFEEN%20ZAID&fontSize=50&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=AI%20%7C%20Machine%20Learning%20%7C%20Full%20Stack%20Development&descAlignY=58&descSize=17"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:070B19,25:4C1D95,50:9333EA,75:EC4899,100:06B6D4&height=250&section=header&text=SOFEEN%20ZAID&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=35&desc=Welcome%20To%20My%20AI%20Universe&descAlignY=58&descSize=22"/>
 
-<a href="https://git.io/typing-svg">
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=AI%2FML+Developer;Computer+Vision+Enthusiast;Deep+Learning+Developer;Building+Full+Stack+AI+Applications;Turning+Ideas+Into+Intelligent+Systems" alt="Typing SVG"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2500&pause=1000&color=C084FC&center=true&vCenter=true&width=700&height=65&lines=Initializing+AI+Universe...;AI%2FML+Developer;Computer+Vision+Enthusiast;Deep+Learning+Developer;Full+Stack+AI+Applications;Building+Intelligent+Systems" alt="Animated introduction"/>
 
 <br/>
 
 <a href="https://www.linkedin.com/in/sofeen-zaid">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 <a href="https://github.com/SOFEEN-ZAID">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-EC4899?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <img src="https://komarev.com/ghpvc/?username=SOFEEN-ZAID&style=for-the-badge&color=0891b2&label=PROFILE+VIEWS"/>
+
+<br/><br/>
+
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+
+</div>
+
+<!-- ================= ABOUT ME ================= -->
+
+## 🌌 Welcome to My Universe
+
+```python
+class Developer:
+    def __init__(self):
+        self.name = "Sofeen Zaid"
+        self.role = "AI/ML Developer"
+        self.education = "B.Tech CSE"
+        self.graduation = 2027
+
+        self.interests = [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Computer Vision",
+            "Deep Learning",
+            "Multimodal AI",
+            "Full Stack Development"
+        ]
+
+        self.current_project = "InspectIQ AI Pro"
+        self.mission = "Build intelligent systems"
+
+    def status(self):
+        return "Learning. Building. Improving."
+
+me = Developer()
+print(me.status())
+```
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/STATUS-BUILDING_AI_SYSTEMS-00D9FF?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/FOCUS-DEEP_LEARNING-C084FC?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MODE-CREATIVE-EC4899?style=for-the-badge"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## ⚡ Technology Arsenal
 
-I am a Computer Science and Engineering student
-passionate about Artificial Intelligence, Machine
-Learning and intelligent software development.
+<div align="center">
 
-- 🎓 B.Tech Computer Science and Engineering | 2027
-- 🤖 Building AI-powered full stack applications
-- 👁️ Interested in Computer Vision and Deep Learning
-- 🧠 Exploring Multimodal AI and intelligent systems
-- 🏭 Currently developing InspectIQ AI Pro
-- 🚀 Open to AI/ML and software development opportunities
-- 🌱 Continuously learning and building practical projects
+### 💻 Programming Languages
 
----
-
-## 🛠️ Technical Arsenal
-
-### Programming Languages
-
-<p align="center">
 <img src="https://skillicons.dev/icons?i=python,java,cpp,js,html,css&theme=dark"/>
-</p>
 
-### Artificial Intelligence & Machine Learning
+### 🧠 Artificial Intelligence & Deep Learning
 
-<p align="center">
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark"/>
-</p>
 
-<p align="center">
-<img src="https://img.shields.io/badge/YOLO11-111F68?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MediaPipe-0097A7?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
+<br/><br/>
+
+<img src="https://img.shields.io/badge/YOLO11-9333EA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/MediaPipe-06B6D4?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/CUDA-76B900?style=for-the-badge&logo=nvidia&logoColor=white"/>
-</p>
+<img src="https://img.shields.io/badge/NLP-EC4899?style=for-the-badge"/>
 
-### Full Stack Development
+### 📊 Data Science
 
-<p align="center">
+<img src="https://img.shields.io/badge/NumPy-4F46E5?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-7C3AED?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Seaborn-DB2777?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Plotly-6366F1?style=for-the-badge&logo=plotly&logoColor=white"/>
+
+### 🌐 Full Stack Development
+
 <img src="https://skillicons.dev/icons?i=react,fastapi,tailwind,sqlite,vite&theme=dark"/>
-</p>
 
-<p align="center">
+<br/><br/>
+
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/REST_API-009688?style=for-the-badge"/>
-</p>
+<img src="https://img.shields.io/badge/REST_API-0891B2?style=for-the-badge"/>
 
-### Developer Tools
+### 🛠️ Developer Tools
 
-<p align="center">
 <img src="https://skillicons.dev/icons?i=git,github,docker,vscode,linux,windows&theme=dark"/>
-</p>
 
----
+<br/><br/>
 
-## 🚀 Featured AI Projects
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+
+</div>
+
+<!-- ================= FEATURED PROJECTS ================= -->
+
+## 🚀 My AI Project Universe
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 👁️ OmniVision AI
 
 **Real-Time Multimodal Visual Assistant**
 
-An intelligent visual assistant combining object
-detection, OCR, voice interaction and AI-powered
-scene understanding.
+![AI](https://img.shields.io/badge/Multimodal_AI-06B6D4?style=flat-square)
+![Vision](https://img.shields.io/badge/Computer_Vision-7C3AED?style=flat-square)
 
-- Real-time computer vision
-- Optical character recognition
-- Voice interaction and speech synthesis
-- Multimodal AI capabilities
+- Real-time object detection
+- OCR and voice interaction
+- Intelligent scene understanding
 - React and FastAPI architecture
-- Working browser-based Web Edition
+- Working browser edition
 
-**Technologies:** Python, OpenCV, React, FastAPI,
-TensorFlow.js, MediaPipe, Docker
+[![Code](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github)](https://github.com/SOFEEN-ZAID/OmniVision-AI)
 
-[![Repository](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/SOFEEN-ZAID/OmniVision-AI)
-[![Demo](https://img.shields.io/badge/Live_Web_Demo-0891B2?style=for-the-badge)](https://sofeen-zaid.github.io/OmniVision-AI-Web/)
+[![Demo](https://img.shields.io/badge/LIVE_DEMO-0891B2?style=for-the-badge)](https://sofeen-zaid.github.io/OmniVision-AI-Web/)
 
----
+</td>
+<td width="50%" valign="top">
 
 ### 🤟 SignBridge AI Pro
 
-**Intelligent Sign Language Recognition System**
+**Intelligent Sign Language Recognition**
 
-An AI-powered accessibility project designed to
-recognize sign language alphabet gestures and
-support interactive learning.
+![DL](https://img.shields.io/badge/Deep_Learning-9333EA?style=flat-square)
+![CNN](https://img.shields.io/badge/CNN_LSTM_RF-EC4899?style=flat-square)
 
 - ASL and ISL alphabet recognition
-- CNN, Random Forest and LSTM models
-- Real-time local gesture recognition
-- Text-to-speech functionality
-- Personalized learning and analytics
 - Six developed recognition models
-- 25,000 processed static gesture images
+- 25,000 processed static images
+- Local live gesture recognition
+- Interactive learning web demo
 
-**Technologies:** Python, TensorFlow, OpenCV,
-MediaPipe, React, FastAPI, SQLite
+[![Code](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github)](https://github.com/SOFEEN-ZAID/SignBridge-AI)
 
-[![Repository](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/SOFEEN-ZAID/SignBridge-AI)
-[![Demo](https://img.shields.io/badge/Interactive_Web_Demo-0891B2?style=for-the-badge)](https://sofeen-zaid.github.io/SignBridge-AI/)
+[![Demo](https://img.shields.io/badge/LEARNING_DEMO-9333EA?style=for-the-badge)](https://sofeen-zaid.github.io/SignBridge-AI/)
 
-The public demo showcases interactive learning.
-Live AI recognition runs in the local edition.
+</td>
+</tr>
 
----
+<tr>
+<td width="50%" valign="top">
 
 ### 🏭 InspectIQ AI Pro
 
-**Intelligent Industrial Defect Detection**
+**Industrial Defect Detection**
 
-![Status](https://img.shields.io/badge/Status-In_Development-orange?style=flat-square)
+![Status](https://img.shields.io/badge/IN_DEVELOPMENT-F59E0B?style=flat-square)
 
-An industrial computer vision project focused on
-automated defect detection and quality inspection.
+- 1,798 prepared steel images
+- 4,183 defect annotations
+- Six defect categories
+- CUDA GPU benchmarking
+- Custom YOLO training planned
 
-- 1,798 prepared steel surface images
-- 4,183 validated defect annotations
-- Six industrial defect categories
-- CUDA-enabled GPU environment
-- Preliminary YOLO11n inference benchmark
-- Custom model training and anomaly detection planned
+[![Code](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github)](https://github.com/SOFEEN-ZAID/InspectIQ-AI)
 
-**Technologies:** Python, PyTorch, YOLO11,
-OpenCV, CUDA, Scikit-learn
-
-[![Repository](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/SOFEEN-ZAID/InspectIQ-AI)
-
----
+</td>
+<td width="50%" valign="top">
 
 ### 📄 CareerMatch AI Pro
 
-**Intelligent Resume Analysis and Career Assistant**
+**Intelligent Resume & Career Assistant**
+
+![NLP](https://img.shields.io/badge/NLP-EC4899?style=flat-square)
+![AI](https://img.shields.io/badge/Semantic_AI-6366F1?style=flat-square)
 
 - Semantic resume matching
 - Skill gap analysis
-- ATS-style resume evaluation
+- ATS-style evaluation
 - Career recommendations
 - Interview preparation
 
-**Technologies:** Python, NLP, Sentence Transformers,
-Scikit-learn, Streamlit
+[![Code](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github)](https://github.com/SOFEEN-ZAID/CareerMatch-AI-Pro)
 
-[![Repository](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/SOFEEN-ZAID/CareerMatch-AI-Pro)
+</td>
+</tr>
 
----
+<tr>
+<td width="50%" valign="top">
 
 ### 📚 AirLearn AI
 
-**AI-Powered Interactive Learning Assistant**
+**Interactive AI Learning Assistant**
+
+![AI](https://img.shields.io/badge/Educational_AI-10B981?style=flat-square)
 
 - Webcam-based air writing
 - Interactive digital whiteboard
 - Voice interaction
 - AI-assisted learning
-- Browser-based demonstration
 
-**Technologies:** Python, OpenCV, MediaPipe,
-React, FastAPI
+[![Code](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github)](https://github.com/SOFEEN-ZAID/AirLearn-AI)
 
-[![Repository](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/SOFEEN-ZAID/AirLearn-AI)
-[![Demo](https://img.shields.io/badge/Live_Web_Demo-0891B2?style=for-the-badge)](https://sofeen-zaid.github.io/AirLearn-AI/)
+[![Demo](https://img.shields.io/badge/LIVE_DEMO-059669?style=for-the-badge)](https://sofeen-zaid.github.io/AirLearn-AI/)
 
----
+</td>
+<td width="50%" valign="top">
 
 ### 👥 CrowdPulse AI Pro
 
-**Intelligent Crowd Density Management**
+**Intelligent Crowd Density Simulation**
+
+![ML](https://img.shields.io/badge/Predictive_Analytics-F43F5E?style=flat-square)
 
 - Multi-zone crowd simulation
-- Predictive crowd analytics
+- Predictive analytics
 - Anomaly detection
-- Automated simulated alerts
-- Interactive monitoring dashboard
+- Simulated automated alerts
 
-**Technologies:** Python, Machine Learning,
-Streamlit, SQLite
+[![Code](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github)](https://github.com/SOFEEN-ZAID/CrowdPulse)
 
-[![Repository](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/SOFEEN-ZAID/CrowdPulse)
+</td>
+</tr>
 
----
+<tr>
+<td colspan="2">
 
 ### 📦 VoluSense AI
 
 **Stereo-Vision 3D Volume Estimation**
 
-- Stereo camera calibration
-- Disparity map generation
-- 3D point cloud reconstruction
-- Approximate object volume estimation
-- Interactive visualization
+![Vision](https://img.shields.io/badge/3D_Computer_Vision-0891B2?style=flat-square)
 
-**Technologies:** Python, OpenCV, NumPy,
-Plotly, Streamlit
+Stereo camera calibration, disparity maps, 3D point cloud reconstruction and approximate object volume estimation.
 
-[![Repository](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/SOFEEN-ZAID/VoluSense-AI)
+[![Code](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github)](https://github.com/SOFEEN-ZAID/VoluSense-AI)
 
----
+</td>
+</tr>
+</table>
 
-## 📊 GitHub Analytics
+<!-- ================= GITHUB ANALYTICS ================= -->
+
+## 📊 GitHub Command Center
 
 <div align="center">
 
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=SOFEEN-ZAID&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SOFEEN-ZAID&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=C084FC&icon_color=22D3EE&text_color=FFFFFF"/>
 
-<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SOFEEN-ZAID&layout=compact&theme=tokyonight&hide_border=true"/>
+<img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SOFEEN-ZAID&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=F472B6&text_color=FFFFFF"/>
 
 <br/><br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=SOFEEN-ZAID&theme=tokyonight&hide_border=true"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=SOFEEN-ZAID&theme=radical&hide_border=true&background=0D1117&ring=C084FC&fire=EC4899&currStreakLabel=22D3EE"/>
+
+</div>
+
+---
+
+## 🏆 GitHub Achievements
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=SOFEEN-ZAID&theme=radical&no-frame=true&no-bg=true&margin-w=8&row=2&column=4"/>
 
 </div>
 
@@ -246,72 +286,74 @@ Plotly, Streamlit
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SOFEEN-ZAID/SOFEEN-ZAID/output/github-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SOFEEN-ZAID/SOFEEN-ZAID/output/github-snake.svg"/>
-  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/SOFEEN-ZAID/SOFEEN-ZAID/output/github-snake.svg"/>
+  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/SOFEEN-ZAID/SOFEEN-ZAID/output/github-snake.svg"/>
 </picture>
 
 </div>
 
 ---
 
-
-
-## 📈 Contribution Activity
+## 🌠 Contribution Galaxy
 
 <div align="center">
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=SOFEEN-ZAID&bg_color=0d1117&color=00d9ff&line=00d9ff&point=ffffff&area=true&hide_border=true)](https://github.com/SOFEEN-ZAID)
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=SOFEEN-ZAID&bg_color=0D1117&color=C084FC&line=EC4899&point=22D3EE&area=true&hide_border=true"/>
 
 </div>
 
 ---
 
+## 🛸 Current Mission
 
----
+<div align="center">
 
-## 🎯 Current Development Focus
-
-| Project | Status |
+| Project | Development Status |
 |---|---|
-| OmniVision AI Web Edition | Working Demo |
-| AirLearn AI | Working Demo |
-| SignBridge AI Pro | Working Demo |
-| InspectIQ AI Pro | In Development |
-| InterviewIQ AI | Planned |
-| VisionFlow AI | Planned |
-| AgroVision AI | Planned |
-
----
-
-## 💡 Areas of Interest
-
-<div align="center">
-
-![Computer Vision](https://img.shields.io/badge/Computer_Vision-0891B2?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-2563EB?style=for-the-badge)
-![Generative AI](https://img.shields.io/badge/Generative_AI-7C3AED?style=for-the-badge)
-![NLP](https://img.shields.io/badge/NLP-0D9488?style=for-the-badge)
-![Multimodal AI](https://img.shields.io/badge/Multimodal_AI-4338CA?style=for-the-badge)
-![Full Stack AI](https://img.shields.io/badge/Full_Stack_AI-0369A1?style=for-the-badge)
+| 👁️ OmniVision AI Web | ![Status](https://img.shields.io/badge/WORKING_DEMO-06B6D4?style=flat-square) |
+| 🤟 SignBridge AI Pro | ![Status](https://img.shields.io/badge/WORKING_DEMO-9333EA?style=flat-square) |
+| 📚 AirLearn AI | ![Status](https://img.shields.io/badge/WORKING_DEMO-10B981?style=flat-square) |
+| 🏭 InspectIQ AI Pro | ![Status](https://img.shields.io/badge/IN_DEVELOPMENT-F59E0B?style=flat-square) |
+| 🎙️ InterviewIQ AI | ![Status](https://img.shields.io/badge/PLANNED-6366F1?style=flat-square) |
+| ✋ VisionFlow AI | ![Status](https://img.shields.io/badge/PLANNED-EC4899?style=flat-square) |
+| 🌱 AgroVision AI | ![Status](https://img.shields.io/badge/PLANNED-059669?style=flat-square) |
 
 </div>
 
 ---
 
-## 🤝 Let's Connect
+## 🔮 Areas of Interest
 
 <div align="center">
 
-Interested in AI/ML, intelligent software systems
-and collaborative development opportunities.
+<img src="https://img.shields.io/badge/Artificial_Intelligence-7C3AED?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Computer_Vision-0891B2?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Deep_Learning-DB2777?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Generative_AI-6366F1?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Multimodal_AI-9333EA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Full_Stack_AI-06B6D4?style=for-the-badge"/>
+
+</div>
+
+---
+
+## 🌐 Connect With Me
+
+<div align="center">
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&pause=1000&color=F472B6&center=true&vCenter=true&width=650&lines=Always+Learning;Always+Building;Always+Exploring+AI;Turning+Ideas+Into+Reality"/>
+
+<br/>
 
 <a href="https://www.linkedin.com/in/sofeen-zaid">
-<img src="https://img.shields.io/badge/Connect_on_LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/CONNECT_ON_LINKEDIN-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <br/><br/>
 
-**Learn. Build. Improve. Repeat.**
+**⚡ Learn. Build. Innovate. Repeat. ⚡**
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:0E7490,100:00D9FF&height=120&section=footer"/>
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%"/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:070B19,25:4C1D95,50:9333EA,75:EC4899,100:06B6D4&height=150&section=footer"/>
 
 </div>
