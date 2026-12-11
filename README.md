@@ -294,6 +294,21 @@ Stereo camera calibration, disparity maps, 3D point cloud reconstruction and app
 ---
 
 
+## 👾 Pac-Man Contribution Universe
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SOFEEN-ZAID/SOFEEN-ZAID/pacman-output/pacman-contribution-graph-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SOFEEN-ZAID/SOFEEN-ZAID/pacman-output/pacman-contribution-graph.svg"/>
+  <img alt="Pac-Man contribution animation" src="https://raw.githubusercontent.com/SOFEEN-ZAID/SOFEEN-ZAID/pacman-output/pacman-contribution-graph.svg"/>
+</picture>
+
+</div>
+
+---
+
+
 ## 🌠 3D Contribution Galaxy
 
 <div align="center">
